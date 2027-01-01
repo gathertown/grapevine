@@ -1,5 +1,8 @@
 # Grapevine
 
+> [!WARNING]
+> **This project is non-production and unmaintained.** It is not recommended for use unless you have had it independently reviewed for security. Do not expect bug fixes, security patches, or support.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A self-hostable unified knowledge store that ingests information from corporate knowledge sources and makes it searchable through an MCP (Model Context Protocol) server.
@@ -67,9 +70,9 @@ Grapevine is an open source knowledge aggregation platform that:
    
    Open http://localhost:5173 to configure data sources and onboard your organization.
 
-### Docker Compose (Production-like)
+### Self-Hosted Deployment
 
-For a production-like deployment, see [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md).
+To deploy Grapevine on your own infrastructure, see [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md). Have it independently reviewed for security first.
 
 ## Configuration
 
@@ -269,7 +272,7 @@ See [docs/connector-ingestion-implementation-guide.md](docs/connector-ingestion-
 
 ## Documentation
 
-- [Self-Hosting Guide](docs/SELF_HOSTING.md) - Production deployment instructions
+- [Self-Hosting Guide](docs/SELF_HOSTING.md) - Self-hosted deployment instructions
 - [Architecture](docs/ARCHITECTURE.md) - Detailed system architecture
 - [Migrations](docs/migrations.md) - Database migration system
 - [Feature Flags](docs/feature-flags.md) - Feature flag configuration
