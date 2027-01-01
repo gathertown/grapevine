@@ -1,5 +1,8 @@
 # Grapevine
 
+> [!WARNING]
+> **This project is non-production and unmaintained.** It is not recommended for use unless you have had it independently reviewed for security. Do not expect bug fixes, security patches, or support.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A self-hostable unified knowledge store that ingests information from corporate knowledge sources and makes it searchable through an MCP (Model Context Protocol) server.
