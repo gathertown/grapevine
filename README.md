@@ -70,9 +70,9 @@ Grapevine is an open source knowledge aggregation platform that:
    
    Open http://localhost:5173 to configure data sources and onboard your organization.
 
-### Docker Compose (Production-like)
+### Self-Hosted Deployment
 
-For a production-like deployment, see [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md).
+To deploy Grapevine on your own infrastructure, see [docs/SELF_HOSTING.md](docs/SELF_HOSTING.md). Have it independently reviewed for security first.
 
 ## Configuration
 
@@ -272,7 +272,7 @@ See [docs/connector-ingestion-implementation-guide.md](docs/connector-ingestion-
 
 ## Documentation
 
-- [Self-Hosting Guide](docs/SELF_HOSTING.md) - Production deployment instructions
+- [Self-Hosting Guide](docs/SELF_HOSTING.md) - Self-hosted deployment instructions
 - [Architecture](docs/ARCHITECTURE.md) - Detailed system architecture
 - [Migrations](docs/migrations.md) - Database migration system
 - [Feature Flags](docs/feature-flags.md) - Feature flag configuration

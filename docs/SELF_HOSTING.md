@@ -1,6 +1,6 @@
 # Self-Hosting Guide
 
-This guide covers deploying Grapevine in a production environment. For local development, see [Local Development Guide](LOCAL_DEVELOPMENT.md).
+This guide covers deploying Grapevine on your own infrastructure. Grapevine is non-production and unmaintained, and is not recommended for use unless you have had it independently reviewed for security. For local development, see [Local Development Guide](LOCAL_DEVELOPMENT.md).
 
 ## Table of Contents
 
